@@ -1,8 +1,6 @@
 # Video-Game-Sales-Analysis
 "Exploratory Data Analysis of video game sales using Python, Pandas, NumPy, and Matplotlib."
 
-# Video Game Sales Analysis 🎮
-
 ## Project Overview
 This project focuses on Exploratory Data Analysis (EDA) of a video game sales dataset using Python. The objective is to identify sales trends, compare video game genres and platforms, and understand relationships between regional and global sales.
 

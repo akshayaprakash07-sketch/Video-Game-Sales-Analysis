@@ -16,7 +16,7 @@ This project focuses on Exploratory Data Analysis (EDA) of a video game sales da
 - Pandas
 - NumPy
 - Matplotlib
-- Google Colab
+- Kaggle Notebooks
 
 ## Project Workflow
 1. Loaded and explored the dataset.
@@ -30,7 +30,7 @@ This project focuses on Exploratory Data Analysis (EDA) of a video game sales da
 ## Key Observations
 - **Genre:** Action games recorded the highest total global sales, while Strategy games recorded the lowest.
 - **Platform:** PS2 recorded the highest total global sales among all platforms.
-- **Yearly Trend:** Global sales of games released peaked in 2008 at 678.90 million units.
+- **Yearly Trend:** Games released in 2008 recorded the highest total global sales at 678.90 million units.
 - **Regional Sales:** North American sales showed a strong positive correlation with global sales (0.94), followed by European sales (0.90).
 - **Data Quality:** The dataset contained missing values in the Year and Publisher columns, but no duplicate records were found.
 
@@ -40,6 +40,6 @@ The analysis highlights differences in video game sales across genres, platforms
 This project helped me gain practical experience in data cleaning, data manipulation, exploratory data analysis, and data visualization using Python.
 
 ## Repository Contents
-- `/kaggle/input/datasets/ulrikthygepedersen/video-games-sales/video_games_sales.csv` – Dataset
-- `Video_Game_Sales_Analysis.ipynb` – Jupyter Notebook containing the analysis
+- `vgsales.csv` – Dataset
+- `Video_Game_Sales_Analysis.ipynb` – Kaggle notebook containing the analysis
 
